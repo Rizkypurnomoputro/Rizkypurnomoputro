@@ -7,7 +7,7 @@
 
 <!-- Animated Terminal Typing Effect -->
 <a href="https://rizkypurnomoputro.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Rizky+Purnomo+Putro+(rzq.dev);Electrical+Engineering+Undergraduate;IoT+%26+Arduino+Embedded+Prototyping;Web+Circuit+%26+Logic+Gate+Simulators;Custom+Android+Chromium+Browser+Dev" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Rizky+Purnomo+Putro+(rzq.dev);Electrical+Engineering+Undergraduate;Web+Circuit+%26+Logic+Gate+Simulators" alt="Typing SVG" />
 </a>
 
 <br/>
