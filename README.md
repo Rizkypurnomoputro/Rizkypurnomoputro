@@ -20,8 +20,7 @@
 ---
 
 ### `>_` About Me
-Mahasiswa S1 **Teknik Elektro** yang fokus pada perancangan sistem kelistrikan, mikrokontroler/IoT, simulasi rangkaian berbasis web, serta kustomisasi browser Chromium di Android.
-
+Mahasiswa S1 **Teknik Elektro** (padahal no basic wkwkwk)
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cpp,arduino,js,html,css,androidstudio,git,linux&theme=dark" alt="Tech Stack" />
 </div>
