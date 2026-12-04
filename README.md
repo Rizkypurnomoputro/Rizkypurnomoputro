@@ -36,8 +36,6 @@ Mahasiswa S1 **Teknik Elektro** (padahal no basic wkwkwk)
 | :--- | :--- | :--- |
 | **[PowerGuard IoT](https://rizkypurnomoputro.github.io/)** | `JavaScript` `Chart.js` `Electrical` | Simulator pemantauan daya listrik AC (`218V–223V`), kalkulasi arus beban, batas MCB (`450/900/1300 VA`), dan *auto cut-off* saat *overload*. |
 | **[LogicLab](https://rizkypurnomoputro.github.io/)** | `HTML5 Canvas` `OOP JS` | Simulator gerbang logika digital interaktif (`AND`, `OR`, `NOT`, `NAND`, `XOR`) lengkap dengan propagasi sinyal dan rangkaian *Half-Adder*. |
-| **Leanbot Transporter** | `Arduino` `C++` `Odometry` | Sistem kendali robot *pick-and-place* berbasis sensor sentuh, odometri *stepper*, dan aktuator *servo gripper*. |
-| **Custom Android Browser** | `Chromium` `Android` `MV3` | Pengembangan fork browser berbasis Chromium Android dengan dukungan ekstensi Manifest V3. |
 
 </details>
 
