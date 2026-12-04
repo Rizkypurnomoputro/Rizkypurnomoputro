@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Banner Animasi Dino Lokal (URL Raw Absolut agar Anti-Broken Image) -->
+<!-- Banner Animasi Dino Lokal -->
 <img src="https://raw.githubusercontent.com/Rizkypurnomoputro/Rizkypurnomoputro/main/dino-banner.svg" width="100%" alt="Dino Runner Banner" />
 
 <br/>
@@ -21,6 +21,7 @@
 
 ### `>_` About Me
 Mahasiswa S1 **Teknik Elektro** (padahal no basic wkwkwk)
+
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cpp,arduino,js,html,css,androidstudio,git,linux&theme=dark" alt="Tech Stack" />
 </div>
@@ -34,12 +35,13 @@ Mahasiswa S1 **Teknik Elektro** (padahal no basic wkwkwk)
 | Proyek | Fokus Teknologi | Deskripsi |
 | :--- | :--- | :--- |
 | **[PowerGuard IoT](https://rizkypurnomoputro.github.io/)** | `JavaScript` `Chart.js` `Electrical` | Simulator pemantauan daya listrik AC (`218V–223V`), kalkulasi arus beban, batas MCB (`450/900/1300 VA`), dan *auto cut-off* saat *overload*. |
-| **[LogicLab](https://rizkypurnomoputro.github.io/)** | `HTML5 Canvas` `OOP JS` | Simulator gerbang logika digital interaktif (`AND`, `OR`, `NOT`, `NAND`, `XOR`) username=Rizkypurnomoputro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rizkypurnomoputro&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8" height="165" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rizkypurnomoputro&bg_color=0f172a&color=38bdf8&line=0284c7&point=e0f2fe&area=true&hide_border=true" width="100%" />
-</div>
+| **[LogicLab](https://rizkypurnomoputro.github.io/)** | `HTML5 Canvas` `OOP JS` | Simulator gerbang logika digital interaktif (`AND`, `OR`, `NOT`, `NAND`, `XOR`) lengkap dengan propagasi sinyal dan rangkaian *Half-Adder*. |
+| **Leanbot Transporter** | `Arduino` `C++` `Odometry` | Sistem kendali robot *pick-and-place* berbasis sensor sentuh, odometri *stepper*, dan aktuator *servo gripper*. |
+| **Custom Android Browser** | `Chromium` `Android` `MV3` | Pengembangan fork browser berbasis Chromium Android dengan dukungan ekstensi Manifest V3. |
 
 </details>
+
+<br/>
+
+<!-- Animated Wave Footer Lokal -->
+<img src="https://raw.githubusercontent.com/Rizkypurnomoputro/Rizkypurnomoputro/main/wave-footer.svg" width="100%" alt="Animated Wave Footer" />
