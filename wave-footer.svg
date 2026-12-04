@@ -1,0 +1,32 @@
+<svg viewBox="0 0 1200 120" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+  <style>
+    .wave-back {
+      animation: moveWave 7s linear infinite;
+    }
+    .wave-front {
+      animation: moveWave 4.5s linear infinite reverse;
+    }
+    @keyframes moveWave {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-600px); }
+    }
+  </style>
+
+  
+  <path class="wave-back" fill="url(#waveGrad2)" d="M0,60 C150,110 300,10 450,60 C600,110 750,10 900,60 C1050,110 1200,10 1350,60 C1500,110 1650,10 1800,60 L1800,120 L0,120 Z" />
+
+  
+  <path class="wave-front" fill="url(#waveGrad1)" d="M0,75 C150,25 300,115 450,75 C600,25 750,115 900,75 C1050,25 1200,115 1350,75 C1500,25 1650,115 1800,75 L1800,120 L0,120 Z" />
+</svg>
