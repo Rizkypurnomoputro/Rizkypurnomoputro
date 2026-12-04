@@ -1,0 +1,46 @@
+<svg viewBox="0 0 800 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0f172a; }
+    .ground { stroke: #38bdf8; stroke-width: 2; stroke-dasharray: 12 8; animation: scrollGround 0.6s linear infinite; }
+    .dino { fill: #38bdf8; animation: jump 3s ease-in-out infinite; }
+    .obstacle { fill: #f43f5e; animation: moveObstacle 3s linear infinite; }
+    .hud { fill: #94a3b8; font-family: monospace; font-size: 14px; font-weight: bold; }
+
+    @keyframes scrollGround {
+      from { stroke-dashoffset: 20; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes moveObstacle {
+      0% { transform: translateX(820px); }
+      100% { transform: translateX(-40px); }
+    }
+    @keyframes jump {
+      0%, 66%, 92%, 100% { transform: translateY(0); }
+      79% { transform: translateY(-48px); }
+    }
+  </style>
+
+  <rect class="bg" width="800" height="150" rx="10" />
+  <text x="24" y="30" class="hud">SYS.STATUS: ONLINE // RZQ.DEV</text>
+  <text x="640" y="30" class="hud">HI 99999</text>
+
+  
+  <g class="dino">
+    <rect x="120" y="75" width="22" height="18" rx="2" />
+    <rect x="134" y="79" width="3" height="3" fill="#0f172a" />
+    <rect x="112" y="93" width="22" height="18" rx="2" />
+    <rect x="106" y="97" width="6" height="10" />
+    <rect x="115" y="111" width="5" height="9" />
+    <rect x="126" y="111" width="5" height="9" />
+  </g>
+
+  
+  <g class="obstacle">
+    <rect x="0" y="92" width="8" height="28" rx="2" />
+    <rect x="-6" y="100" width="6" height="10" rx="1" />
+    <rect x="8" y="97" width="6" height="10" rx="1" />
+  </g>
+
+  
+  <line class="ground" x1="20" y1="120" x2="780" y2="120" />
+</svg>
